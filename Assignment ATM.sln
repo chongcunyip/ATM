@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assignment ATM", "Assignment ATM\Assignment ATM.csproj", "{0BF5C037-86D3-4EB5-AA08-561DA732184C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0BF5C037-86D3-4EB5-AA08-561DA732184C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0BF5C037-86D3-4EB5-AA08-561DA732184C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0BF5C037-86D3-4EB5-AA08-561DA732184C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0BF5C037-86D3-4EB5-AA08-561DA732184C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CD53717F-5BCA-4883-BD68-5BEA2554181E}
+	EndGlobalSection
+EndGlobal
